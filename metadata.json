@@ -1,0 +1,5 @@
+{
+  "name": "n8n OneDrive Excel Automator",
+  "description": "A configuration and generation tool for creating scalable n8n workflows to automate Excel file refreshing in OneDrive subfolders.",
+  "requestFramePermissions": []
+}
